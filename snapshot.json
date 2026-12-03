@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-11-25",
-  "updatedAt": "2026-11-25T13:47:10.703Z",
-  "exportedAt": "2026-11-25T13:52:52.287Z",
+  "dataAsOf": "2026-12-03",
+  "updatedAt": "2026-12-03T03:21:37.290Z",
+  "exportedAt": "2026-12-03T03:27:07.427Z",
   "districtCode": "VA-02",
   "data": {
     "DISTRICT": {
@@ -79,7 +79,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-06-11",
-        "lastVerified": "2026-11-25",
+        "lastVerified": "2026-12-03",
         "confidence": "high"
       },
       "src-va-code-24-2": {
@@ -1835,17 +1835,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-11-25-va02-auto",
-      "startedAt": "2026-11-25T13:47:09.759Z",
-      "completedAt": "2026-11-25T13:47:10.703Z",
+      "id": "run-2026-12-03-va02-auto",
+      "startedAt": "2026-12-03T03:21:36.385Z",
+      "completedAt": "2026-12-03T03:21:37.290Z",
       "triggerType": "scheduled",
       "sourcesChecked": 11,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-11-25 for VA-02. Sources checked: 11. LLM verifications: 2. 1 lastVerified bump on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-03 for VA-02. Sources checked: 11. LLM verifications: 2. 1 lastVerified bump on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-02T13:47:10.703Z",
+    "NEXT_REFRESH_AT": "2026-12-10T03:21:37.290Z",
     "WEEKLY_REPORT": {
       "id": "wr-va02-2026-w24",
       "periodStart": "2026-06-08",
